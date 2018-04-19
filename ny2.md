@@ -1,1 +1,6 @@
-https://www.nycgo.com/attractions/jump-into-the-light
+мобильный
+такси
+поезд
+доп отель
+банк карта
+
